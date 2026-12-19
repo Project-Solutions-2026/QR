@@ -1,0 +1,9 @@
+{
+  "name": "QR",
+  "description": "Make QR codes for links, Wi-Fi and contacts, and read the QR code in any picture.",
+  "version": "1.0.0",
+  "author": "Project Solutions",
+  "entry": "index.html",
+  "icon": "icon.svg",
+  "permissions": ["files"]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="24 20 66 66">
+  <!-- QR mark: a rounded square with three corner finder marks, the family wink and a sparkle. -->
+  <rect x="28" y="30" width="52" height="52" rx="11" fill="#FFC94D"/>
+  <rect x="34" y="36" width="10" height="10" rx="2.5" fill="none" stroke="#D9A233" stroke-width="3"/>
+  <rect x="64" y="36" width="10" height="10" rx="2.5" fill="none" stroke="#D9A233" stroke-width="3"/>
+  <rect x="34" y="66" width="10" height="10" rx="2.5" fill="none" stroke="#D9A233" stroke-width="3"/>
+  <rect x="66" y="68" width="6" height="6" rx="1.5" fill="#D9A233"/>
+  <circle cx="47" cy="56" r="3.2" fill="#15161C"/>
+  <path d="M57,56 L65,53.2" stroke="#15161C" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M46,63 Q54.5,71 63.5,61" fill="none" stroke="#15161C" stroke-width="3.8" stroke-linecap="round"/>
+  <path d="M84,22 l2.4,6.4 l6.4,2.4 l-6.4,2.4 l-2.4,6.4 l-2.4,-6.4 l-6.4,-2.4 l6.4,-2.4 Z" fill="#FFE7B0"/>
+</svg>

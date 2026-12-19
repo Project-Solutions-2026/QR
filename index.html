@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>QR</title>
+  <link rel="stylesheet" href="_hub/hub.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="icon.svg" alt="" width="40" height="40">
+    <div>
+      <h1>QR</h1>
+      <p class="hub-muted">Make QR codes, and read them from a picture.</p>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab on" data-tab="make">Make a code</button>
+    <button class="tab" data-tab="read">Read a code</button>
+  </div>
+
+  <!-- Make -->
+  <section class="hub-card pane" data-pane="make">
+    <div class="kinds">
+      <button class="kind on" data-kind="text">Link or text</button>
+      <button class="kind" data-kind="wifi">Wi-Fi</button>
+      <button class="kind" data-kind="contact">Contact</button>
+    </div>
+
+    <div class="cols">
+      <div class="form">
+        <div class="kpane" data-k="text">
+          <label for="t-text">Link or text</label>
+          <textarea id="t-text" rows="5" placeholder="https://example.com, or any text"></textarea>
+        </div>
+
+        <div class="kpane hidden" data-k="wifi">
+          <label for="w-ssid">Network name</label>
+          <input id="w-ssid" autocomplete="off" spellcheck="false">
+          <label for="w-pass">Password</label>
+          <input id="w-pass" autocomplete="off" spellcheck="false">
+          <label for="w-sec">Security</label>
+          <select id="w-sec">
+            <option value="WPA">WPA, WPA2 or WPA3 (most networks)</option>
+            <option value="WEP">WEP (old networks)</option>
+            <option value="nopass">No password</option>
+          </select>
+          <label class="check"><input type="checkbox" id="w-hidden"> Hidden network</label>
+          <p class="hub-muted small">Phones can join the network by scanning this, without typing the password. Anyone who sees the code can join, so only show it to people you'd give the password to.</p>
+        </div>
+
+        <div class="kpane hidden" data-k="contact">
+          <label for="c-name">Name</label>
+          <input id="c-name" autocomplete="off">
+          <label for="c-phone">Phone</label>
+          <input id="c-phone" autocomplete="off">
+          <label for="c-email">Email</label>
+          <input id="c-email" autocomplete="off">
+          <label for="c-org">Organisation</label>
+          <input id="c-org" autocomplete="off">
+          <label for="c-web">Website</label>
+          <input id="c-web" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="preview">
+        <div id="box" class="box empty"><canvas id="cv" width="256" height="256"></canvas><span id="box-msg">Your code appears here</span></div>
+        <p id="check" class="status"></p>
+        <div class="row">
+          <button id="save-png" class="hub-primary" disabled>Save PNG</button>
+          <button id="save-svg" disabled>Save SVG</button>
+        </div>
+        <label class="size">Size
+          <select id="size">
+            <option value="512">Small (512 pixels)</option>
+            <option value="1024" selected>Medium (1024 pixels)</option>
+            <option value="2048">Large, for printing (2048 pixels)</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p id="make-status" class="status"></p>
+  </section>
+
+  <!-- Read -->
+  <section class="hub-card pane hidden" data-pane="read">
+    <p class="hub-muted">Choose a picture with a QR code in it, such as a screenshot or a photo. QR finds the code anywhere in the picture.</p>
+    <button id="read-open" class="hub-primary">Choose an image</button>
+    <p id="read-status" class="status"></p>
+    <div id="result" class="hidden">
+      <h3 id="r-title"></h3>
+      <dl id="r-fields"></dl>
+      <pre id="r-text"></pre>
+      <p id="r-note" class="note hidden"></p>
+      <div class="row">
+        <button id="r-copy">Copy</button>
+        <button id="r-open" class="hidden">Open link</button>
+        <span id="r-copied" class="copied"></span>
+      </div>
+    </div>
+  </section>
+
+  <p class="hub-muted small foot">Everything happens on your computer. Nothing you make or read is saved or sent anywhere.</p>
+
+  <script src="_hub/hub.js"></script>
+  <script src="qrcode.js"></script>
+  <script src="jsQR.js"></script>
+  <script src="codes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
