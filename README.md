@@ -4,6 +4,16 @@ Make QR codes for links, Wi-Fi and contact details, and read the QR code in any 
 
 ![QR in Solutions Hub](screenshot.png)
 
+## Videos
+
+How to use it (59 s):
+
+https://github.com/user-attachments/assets/46c29bec-ed50-44b4-9d47-6b8db7979bcf
+
+Promo (32 s):
+
+https://github.com/user-attachments/assets/a9896d18-53b2-4b0f-94c4-723fd5bc0c6a
+
 ## Install it
 
 You need Solutions Hub 0.3 or newer. In the hub, go to Home, Community app, Add from GitHub, and paste:
